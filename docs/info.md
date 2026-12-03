@@ -9,7 +9,7 @@ A free-running LFSR picks the line at the moment of the press.
 | Itanium the GOAT | 1/8 |
 | RISC? No thanks... | 1/8 |
 | I use Arch, btw. | 1/8 |
-| Wish I was Intel 18A. | 1/2 |
+| Wish I was 18A. | 1/2 |
 
 `uo[1]` is high while sending. `uo[2]` is high when one of the first four lines was picked.
 This is a parody project and is not affiliated with Intel.

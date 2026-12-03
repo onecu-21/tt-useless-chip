@@ -27,7 +27,7 @@ module tt_um_onecu21_gacha_intel (
         3'd1: s = "Itanium the GOAT      \015\n";
         3'd2: s = "RISC? No thanks...    \015\n";
         3'd3: s = "I use Arch, btw.      \015\n";
-        default: s = "Wish I was Intel 18A. \015\n";
+        default: s = "Wish I was 18A.       \015\n";
       endcase
       rom = s[8*(23-i) +: 8];
     end

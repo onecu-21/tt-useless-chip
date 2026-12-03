@@ -5,7 +5,7 @@ from cocotb.triggers import ClockCycles, FallingEdge
 
 DIV = 87
 LINES = ["In intel we trust", "Itanium the GOAT", "RISC? No thanks...",
-         "I use Arch, btw.", "Wish I was Intel 18A."]
+         "I use Arch, btw.", "Wish I was 18A."]
 
 
 def tx(dut):
