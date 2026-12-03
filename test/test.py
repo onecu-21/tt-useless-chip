@@ -4,7 +4,7 @@ from cocotb.clock import Clock
 from cocotb.triggers import ClockCycles, FallingEdge
 
 DIV = 87
-LINES = ["In intel we trust", "Itanium the GOAT", "RISC? No thanks...",
+LINES = ["Holy: 37.388,-121.964 Heresy: 37.383,-121.970", "Itanium the GOAT", "RISC? No thanks...",
          "I use Arch, btw.", "Wish I was 18A."]
 
 
@@ -14,7 +14,7 @@ def tx(dut):
 
 async def read_line(dut):
     out = ""
-    for _ in range(24):
+    for _ in range(54):
         if tx(dut):
             await FallingEdge(dut.clk)
             while tx(dut):
@@ -41,7 +41,7 @@ async def test_project(dut):
     await ClockCycles(dut.clk, 10)
     assert tx(dut) == 1
 
-    for _ in range(3):
+    for _ in range(8):
         reader = cocotb.start_soon(read_line(dut))
         dut.ui_in.value = 1
         await ClockCycles(dut.clk, 140000)   # longer than one debounce tick

@@ -5,7 +5,7 @@ A free-running LFSR picks the line at the moment of the press.
 
 | Line | Chance |
 |---|---|
-| In intel we trust | 1/8 |
+| Holy: 37.388,-121.964 Heresy: 37.383,-121.970 | 1/8 |
 | Itanium the GOAT | 1/8 |
 | RISC? No thanks... | 1/8 |
 | I use Arch, btw. | 1/8 |
