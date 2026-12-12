@@ -2,6 +2,8 @@
 
 # Tiny Tapeout Verilog Project Template
 
+English · [한국어](README.ko-KR.md)
+
 - [Read the documentation for project](docs/info.md)
 
 ## What is Tiny Tapeout?
